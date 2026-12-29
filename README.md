@@ -20,10 +20,6 @@ quranic-root-dictionary.json
 
 A structured Arabic root dictionary designed to support the exploration of Quranic vocabulary through its triliteral roots and lexical meanings. Currently it has the dictionaries 'Kitab al 'Ayn' by Khalil Ibn Ahmad [d. 170AH], 'Maqayis al Lugha' by Ibn Faris [d. 395AH], 'Lisab al Arab' by Ibn Manzur [d. 711AH], 'Mufradat al Raghib' by Raghib al Isfahani [d. 502AH], 'Al Sihah' by Al Jawhari [d. 303AH] and 'A Dictionary of Modern Written Arabic' by Hans Wehr [d. 1981CE].
 
-Useful for: 
-
-Arabic lexical research, Quranic vocabulary exploration, Root-based word searches, Building Arabic dictionaries and linguistic tools
-
 3. Quranic Thematic Index
 
 quran-topics.json
